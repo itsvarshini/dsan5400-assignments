@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: nb
+Version: 0.1.0
+Summary: Naive Bayes (NB) classifier for text data via bags-of-words counts and Lidstone Smoothing.
+Author: Varshini Chellapilla
+Requires-Python: >=3.6
+Description-Content-Type: text/markdown
+Requires-Dist: numpy
+Requires-Dist: pandas
+Dynamic: author
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+((needs to contain a high-level description of what your code does, as well as an explanation of how to use it))
