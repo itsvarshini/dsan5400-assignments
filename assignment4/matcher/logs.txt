@@ -1,0 +1,25 @@
+INFO: Training: 1999250 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-train.ts
+INFO: Testing: 500749 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-test.tsv
+INFO: precision: 0.800
+INFO: recall: 0.422
+INFO: f1: 0.553
+INFO: Training: 1999250 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-train.tsv
+INFO: Testing: 500749 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-test.tsv
+INFO: precision: 1.000
+INFO: recall: 0.067
+INFO: f1: 0.125
+INFO: Training: 1999250 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-train.tsv
+INFO: Testing: 500749 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-test.tsv
+INFO: precision: 0.800
+INFO: recall: 0.422
+INFO: f1: 0.553
+INFO: Training: 1999250 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-train.tsv
+INFO: Testing: 500749 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-test.tsv
+INFO: precision: 1.000
+INFO: recall: 0.067
+INFO: f1: 0.125
+INFO: Training: 1999250 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-train.tsv
+INFO: Testing: 500749 Comparisons to /Users/varshinic/Documents/Georgetown/DSAN5400/dsan5400-assignments/assignment4/matcher/data/annotated-index-test.tsv
+INFO: precision: 0.800
+INFO: recall: 0.422
+INFO: f1: 0.553
